@@ -1,3 +1,4 @@
+import os
 import discord
 from discord.ext import commands
 from flask import Flask
@@ -15,7 +16,7 @@ def run_web():
 Thread(target=run_web).start()
 
 
-TOKEN = "YOUR_TOKEN_HERE"
+TOKEN = os.getenv("TOKEN")
 
 intents = discord.Intents.all()
 
